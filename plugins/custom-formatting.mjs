@@ -24,7 +24,9 @@ const baseStyles = {
   verb: 'text-[--artemis-red] dark:text-[--darktemis-red] border rounded-md border-[--artemis-red] dark:border-[--darktemis-red] bg-[--artemis-bg-red] dark:bg-[--darktemis-bg-red] cursor-help',
   object: 'text-[--artemis-blue] dark:text-[--darktemis-blue] border rounded-md border-[--artemis-blue] dark:border-[--darktemis-blue] bg-[--artemis-bg-blue] dark:bg-[--darktemis-bg-blue] cursor-help',
   bluehighlight: 'text-[--artemis-blue] dark:text-[--darktemis-blue] font-bold bg-[--artemis-bg-blue] dark:bg-[--darktemis-bg-blue]',
-  redhighlight: 'text-[--artemis-red] dark:text-[--darktemis-red] font-bold bg-[--artemis-bg-red] dark:bg-[--darktemis-bg-red]'
+  redhighlight: 'text-[--artemis-red] dark:text-[--darktemis-red] font-bold bg-[--artemis-bg-red] dark:bg-[--darktemis-bg-red]',
+  yellowhigh:  'text-[--artemis-yellow] dark:text-[--darktemis-yellow] border rounded-md border-[--artemis-yellow] bg-[--artemis-bg-yellow] dark:border-[--darktemis-yellow] dark:bg-[--darktemis-bg-yellow]',
+
 };
 
 
@@ -32,7 +34,8 @@ const styles = {
   ...baseStyles,
   highlight: baseStyles.high,
   subj: baseStyles.subject,
-  obj: baseStyles.object
+  obj: baseStyles.object,
+  huh: baseStyles.unclear
 };
 
 const directives = [];
@@ -78,7 +81,7 @@ function createSwapDirective(name, removeKey, addKey) {
 directives.push(createSwapDirective('change', 'remove', 'add'));
 directives.push(createSwapDirective('replace', 'remove', 'add'));
 directives.push(createSwapDirective('rewrite', 'omit', 'clarify'));
-directives.push(createSwapDirective('colloc', 'weird', 'colloc'));
+directives.push(createSwapDirective('recolloc', 'weird', 'colloc'));
 
 const plugin = { name: 'English Auto Format Directives', roles: directives };
 
