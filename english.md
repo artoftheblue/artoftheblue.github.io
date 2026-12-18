@@ -59,7 +59,7 @@ numbering:
 
 :::{warning} Обо мне
 :label: qualifications
-🍓 22 годa <br>
+🍓 23 годa <br>
 🍎 уровень английского {bluehighlight}`C2` <br>
 🍐 {bluehighlight}`призёр ВсОШ` по английскому 2021 <br>
 🍊 {bluehighlight}`100 баллов ЕГЭ` 2021 <br>
