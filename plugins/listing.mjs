@@ -3,7 +3,7 @@
 import fs from 'fs';
 import path from 'path';
 import { mystParse } from 'myst-parser';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import * as glob from 'glob';
 
 function safeText(value) {
